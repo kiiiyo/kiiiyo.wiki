@@ -3,6 +3,10 @@
 
 - [Goodbye Dependabot Preview, hello Dependabot!](https://github.blog/2021-04-29-goodbye-dependabot-preview-hello-dependabot/)
 
+### Shel
+
+- [fishのキーバインド一覧](https://qiita.com/ryotako/items/ba7483b6fde025c91cef)
+
 ## Reference
 
 - [Slackmojis](https://slackmojis.com/)
