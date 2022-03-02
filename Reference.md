@@ -2,7 +2,7 @@
 
 ## Design
 
-### Design　System
+### DesignSystem
 
 - [Design at Goldman Sachs](https://design.gs.com/home)
 
