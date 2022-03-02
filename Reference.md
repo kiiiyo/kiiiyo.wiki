@@ -5,6 +5,7 @@
 ### DesignSystem
 
 - [Design at Goldman Sachs](https://design.gs.com/home)
+- [Meet Spectrum, Adobe’s design system](https://spectrum.adobe.com/)
 
 ## Github
 
