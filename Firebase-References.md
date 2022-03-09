@@ -19,4 +19,4 @@ Firebase に関する参考文献を以下にまとめる。
 
 ## ブログ
 
-- TBD
+- [Next.js × Firebase で Web サービスを作った](https://kk-web.link/blog/20210314)
