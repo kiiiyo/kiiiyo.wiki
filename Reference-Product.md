@@ -9,8 +9,11 @@ Information about the product is summarized here.
 - Service
 - Misc
 
-## Article
+## Media
 
+- [All Star SaaS](https://blog.allstarsaas.com/)
+
+## Article
 
 ### Note
 
@@ -38,8 +41,9 @@ Information about the product is summarized here.
 
 ## Service
 
-- [baremetrics](https://baremetrics.com/) (CS関連)
-- [ビザスク](https://visasq.co.jp/) (リサーチ関連)
+- [ALLO](https://allo.io/) - オンライン関連
+- [baremetrics](https://baremetrics.com/) - CS関連
+- [ビザスク](https://visasq.co.jp/) - リサーチ関連
 
 ## Misc
 
