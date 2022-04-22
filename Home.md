@@ -13,6 +13,6 @@ Welcome to the kiiiyo wiki!
 
 ## Reference
 
-- [PdM](https://github.com/kiiiyo/kiiiyo/wiki/Reference-PdM)
+- [Product](https://github.com/kiiiyo/kiiiyo/wiki/Reference-Product)
 - [Firebase](https://github.com/kiiiyo/kiiiyo/wiki/Reference-Firebase)
 
