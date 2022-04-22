@@ -15,6 +15,6 @@ Information about the product is summarized here.
 ## Podcast
 
 - [FREE AGENDA](https://podcasts.apple.com/us/podcast/free-agenda-by-hikaru-yamotty/id1501550216)
-
+- [Brainstorming](https://anchor.fm/brain-storming)
 
 
