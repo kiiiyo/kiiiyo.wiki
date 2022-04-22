@@ -61,5 +61,6 @@ Information about the product is summarized here.
 - [【Auth0×Bubble】ソーシャルログインを実装する](https://note.com/takashitheneet/n/n64eada9a0f59)
 - [yamotty.tokyo](https://yamotty.tokyo/)
 - [Books & Quotes｜名著と名言を紹介するサイト](https://bubble.io/domain_not_supported?domain=books-and-quotes.com)
+- [24. 急成長を続けるノーコードアプリサービスAppifyの事業モデル & スタートアップの採用と報酬設計 w/@yuzushioh](https://podcasts.apple.com/jp/podcast/24-%E6%80%A5%E6%88%90%E9%95%B7%E3%82%92%E7%B6%9A%E3%81%91%E3%82%8B%E3%83%8E%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9appify%E3%81%AE%E4%BA%8B%E6%A5%AD%E3%83%A2%E3%83%87%E3%83%AB-%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%81%AE%E6%8E%A1%E7%94%A8%E3%81%A8%E5%A0%B1%E9%85%AC%E8%A8%AD%E8%A8%88/id1514705969?i=1000520502518)
 
 
