@@ -9,7 +9,7 @@ Welcome to the kiiiyo wiki!
 
 ## Handbook
 
-- List
+- [Handbook General](https://github.com/kiiiyo/kiiiyo/wiki/Handbook-General)
 
 ## Reference
 
