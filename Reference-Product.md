@@ -9,6 +9,10 @@ Information about the product is summarized here.
 - Service
 - Misc
 
+## Docs
+
+- [Product Management’s Guiding Star](https://www.productmanifesto.com/)
+
 ## Media
 
 - [All Star SaaS](https://blog.allstarsaas.com/)
@@ -54,6 +58,8 @@ Information about the product is summarized here.
 - [DrawSQL](https://drawsql.app/) - 設計関連
 - [draw.io](https://drawio-app.com/) - 設計関連
 - [FlutterFlow](https://flutterflow.io/) - ノーコード
+- [Flyle](https://flyle.io/jp) - 顧客セグメント毎に必要な機能を
+可視化し、意思決定のROIを高める
 
 ## Misc
 
